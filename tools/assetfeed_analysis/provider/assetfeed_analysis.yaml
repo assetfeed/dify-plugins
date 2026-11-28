@@ -2,9 +2,9 @@ identity:
   author: assetfeed
   name: assetfeed_analysis
   label:
-    en_US: AssetFeed Tools
+    en_US: AssetFeed AI Detector and OCR
   description:
-    en_US: AI text detector, OCR and finance post classifier.
+    en_US: AI detector for English text, OCR for images and a finance post classifier.
   icon: icon.svg
   icon_dark: icon-dark.svg
   tags:

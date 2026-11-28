@@ -5,7 +5,7 @@ name: assetfeed
 label:
   en_US: AssetFeed
 description:
-  en_US: Embedding and rerank models.
+  en_US: AssetFeed text embedding and rerank models for knowledge base retrieval.
 icon: icon.svg
 icon_dark: icon-dark.svg
 resource:

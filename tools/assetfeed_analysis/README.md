@@ -13,7 +13,7 @@ The embedding and rerank models are in the companion model provider plugin `asse
 ## Setup
 
 1. Create an API key on the [AssetFeed API keys page](https://assetfeed.com/api-keys). You need an AssetFeed account. Pricing is on the [pricing page](https://assetfeed.com/pricing).
-2. In Dify, open **Tools**, find **AssetFeed Tools** and select **Authorize**.
+2. In Dify, open **Tools**, find **AssetFeed AI Detector and OCR** and select **Authorize**.
 3. Paste the API key. Saving the key sends a one-word test text to the AI detector and rejects the key if AssetFeed answers 401 or 403.
 
 ## Usage

@@ -14,7 +14,7 @@ Nothing. The plugin keeps no copy of your texts or results, writes no logs of th
 
 ## What AssetFeed does with the data
 
-How AssetFeed handles the data sent to its models is described in the [inference data policy](https://assetfeed.com/inference-data-policy). Account data is covered by the [privacy policy](https://assetfeed.com/privacy-policy).
+How AssetFeed handles the data sent to its models is described in the [inference data policy](https://assetfeed.com/inference-data-policy). Account data is covered by the [privacy policy](https://assetfeed.com/privacy-policy). Requests paid for with free-plan credits may be stored for up to 24 months and used to train AssetFeed models (inference data policy, section 3).
 
 ## Contact
 
