@@ -1,0 +1,31 @@
+identity:
+  name: ocr
+  author: assetfeed
+  label:
+    en_US: OCR
+description:
+  human:
+    en_US: Read the text in up to 8 images. PNG, JPEG, WebP or GIF, up to 15 MB each.
+  llm: Extract the text from images. Pass uploaded image files, image URLs, or both, up to 8 images in total.
+parameters:
+  - name: images
+    type: files
+    required: false
+    label:
+      en_US: Image files
+    human_description:
+      en_US: PNG, JPEG, WebP or GIF images, up to 15 MB each.
+    llm_description: Image files to read.
+    form: llm
+  - name: image_urls
+    type: string
+    required: false
+    label:
+      en_US: Image URLs
+    human_description:
+      en_US: One or more http(s) image URLs, separated by commas or new lines.
+    llm_description: Comma- or newline-separated http(s) image URLs to read.
+    form: llm
+extra:
+  python:
+    source: tools/ocr.py

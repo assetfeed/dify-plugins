@@ -1,0 +1,30 @@
+identity:
+  author: assetfeed
+  name: assetfeed_analysis
+  label:
+    en_US: AssetFeed Tools
+  description:
+    en_US: AI text detector, OCR and finance post classifier from AssetFeed.
+  icon: icon.svg
+  icon_dark: icon-dark.svg
+  tags:
+    - finance
+    - image
+credentials_for_provider:
+  api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: API Key
+    placeholder:
+      en_US: Enter your AssetFeed API key
+    help:
+      en_US: Create an API key on the AssetFeed API keys page.
+    url: https://assetfeed.com/api-keys
+tools:
+  - tools/ai_detector.yaml
+  - tools/ocr.yaml
+  - tools/classifier.yaml
+extra:
+  python:
+    source: provider/assetfeed_analysis.py

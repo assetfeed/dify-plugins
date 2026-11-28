@@ -1,0 +1,6 @@
+model: assetfeed-rerank-v1
+label:
+  en_US: assetfeed-rerank-v1
+model_type: rerank
+model_properties:
+  context_size: 4096

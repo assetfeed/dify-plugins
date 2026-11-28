@@ -1,0 +1,39 @@
+version: 0.1.0
+type: plugin
+author: assetfeed
+name: assetfeed_analysis
+label:
+  en_US: AssetFeed Tools
+description:
+  en_US: AI text detector, OCR and finance post classifier from AssetFeed, used with an AssetFeed API key.
+icon: icon.svg
+icon_dark: icon-dark.svg
+resource:
+  memory: 268435456
+  permission:
+    tool:
+      enabled: true
+plugins:
+  tools:
+    - provider/assetfeed_analysis.yaml
+meta:
+  version: 0.1.0
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 1.0.0
+created_at: 2026-11-29T00:00:00Z
+network:
+  domains:
+    - api.assetfeed.com
+privacy: PRIVACY.md
+repo: https://github.com/assetfeed/dify-plugins
+contact: support@assetfeed.com
+tags:
+  - finance
+  - image
+verified: false

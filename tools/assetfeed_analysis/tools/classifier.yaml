@@ -1,0 +1,22 @@
+identity:
+  name: classifier
+  author: assetfeed
+  label:
+    en_US: Finance Post Classifier
+description:
+  human:
+    en_US: Label a finance post. Returns content type, promo type, asset classes, event type, direction and the entities it mentions.
+  llm: Classify the text of a finance or crypto post. Returns labels (content type, promo type, asset classes, event type, direction) and the entities mentioned.
+parameters:
+  - name: text
+    type: string
+    required: true
+    label:
+      en_US: Post text
+    human_description:
+      en_US: The text of the post, up to 6000 characters.
+    llm_description: The text of the finance post, up to 6000 characters.
+    form: llm
+extra:
+  python:
+    source: tools/classifier.py
