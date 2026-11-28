@@ -5,7 +5,7 @@ name: assetfeed_analysis
 label:
   en_US: AssetFeed Tools
 description:
-  en_US: AI text detector, OCR and finance post classifier from AssetFeed, used with an AssetFeed API key.
+  en_US: AI text detector, OCR and finance post classifier.
 icon: icon.svg
 icon_dark: icon-dark.svg
 resource:

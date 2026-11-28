@@ -2,7 +2,7 @@ provider: assetfeed
 label:
   en_US: AssetFeed
 description:
-  en_US: AssetFeed text embedding and rerank models.
+  en_US: Embedding and rerank models.
 icon_small:
   en_US: icon.svg
 icon_small_dark:
